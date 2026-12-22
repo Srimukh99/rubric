@@ -1,14 +1,19 @@
 # rubric
 
-**The standard your coding agent is held to.** · v0.8
+**14 skills for coding agents** · [Install](#installation) · [See the workflow](#the-workflow) · [Review the evidence](#evidence)
 
-rubric is an engineering methodology for coding agents, delivered as a library of composable skills. It gives an agent the habits a senior team takes for granted: establish a design before writing code, drive implementation with tests, debug from evidence rather than guesswork, review a change before merging it, and prove work is finished before claiming it is.
+Rubric helps coding agents plan changes, reproduce bugs, and verify fixes. It pairs instructions with scripts that check the work. For example, if an agent makes a failing test pass by weakening an assertion, the test guard flags the change.
 
-What separates it from a document of good intentions is that the important parts are executable. A gate blocks secrets and debug leftovers before a commit. A guard detects a test that was weakened to make a build pass. An iteration loop reverts any step that regresses. None of that depends on a model remembering to be careful.
+| Try asking your agent | What to expect |
+| --- | --- |
+| “Find out why this test fails intermittently.” | `debug` gathers evidence and isolates the cause before editing code. |
+| “Reduce latency without breaking existing tests.” | `ratchet` measures each attempt and rolls back regressions. |
+| “Is this change ready to merge?” | `ship` checks for secrets and debug leftovers and asks for fresh verification output. |
 
-Fourteen core skills cover the delivery cycle. Four optional packs add depth for regulated domains, data platforms, Kubernetes, and API and agent design.
+Start with the core skills. Optional packs cover regulated systems, data platforms, Kubernetes, and API and agent design.
 
-## Table of Contents
+<details>
+<summary>Browse the full guide</summary>
 
 - [How it works](#how-it-works)
 - [Requirements](#requirements)
@@ -32,6 +37,8 @@ Fourteen core skills cover the delivery cycle. Four optional packs add depth for
 - [Roadmap](#roadmap)
 - [Scope and limitations](#scope-and-limitations)
 - [License](#license)
+
+</details>
 
 ## How it works
 
